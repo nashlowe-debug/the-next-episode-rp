@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="description"
+    content="The Next Episode RP — a FiveM roleplay community built around immersive stories, memorable characters, and the next chapter of your RP experience."
+  >
+
+  <meta name="theme-color" content="#080808">
+
+  <meta property="og:title" content="The Next Episode RP">
+  <meta
+    property="og:description"
+    content="Your story doesn't end here. Welcome to The Next Episode RP."
+  >
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/tne-logo.png">
+
+  <title>The Next Episode RP | FiveM Roleplay</title>
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="nav-container">
+      <a class="brand" href="#home" aria-label="The Next Episode RP home">
+        <img
+          src="assets/tne-logo.png"
+          alt="The Next Episode RP"
+          class="brand-logo"
+        >
+
+        <div class="brand-copy">
+          <span class="brand-name">THE NEXT EPISODE</span>
+          <span class="brand-subtitle">ROLEPLAY</span>
+        </div>
+      </a>
+
+      <button
+        class="mobile-menu-button"
+        id="mobileMenuButton"
+        type="button"
+        aria-label="Open navigation"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#community">Community</a>
+        <a href="#rules">Rules</a>
+        <a href="#faq">FAQ</a>
+
+        <a
+          class="nav-discord"
+          href="https://discord.gg/6Z7ubRYJbv"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Join Discord
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-background" aria-hidden="true">
+        <div class="hero-orb hero-orb-red"></div>
+        <div class="hero-orb hero-orb-purple"></div>
+        <div class="hero-orb hero-orb-green"></div>
+        <div class="hero-grid"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-logo-wrap reveal">
+          <div class="logo-aura"></div>
+
+          <img
+            src="assets/tne-logo.png"
+            alt="The Next Episode RP logo"
+            class="hero-logo"
+          >
+        </div>
+
+        <div class="hero-copy reveal">
+          <div class="eyebrow">
+            <span class="status-dot"></span>
+            FiveM Roleplay Community
+          </div>
+
+          <h1>
+            THIS ISN'T THE END.
+            <span>IT'S THE NEXT EPISODE.</span>
+          </h1>
+
+          <p>
+            Step into a city driven by character, consequence, and community.
+            Build your story, create your legacy, and decide what happens next.
+          </p>
+
+          <div class="hero-actions">
+            <button
+              class="button button-primary"
+              id="playButton"
+              type="button"
+            >
+              <span>Play Now</span>
+              <span class="button-arrow">→</span>
+            </button>
+
+            <a
+              class="button button-secondary"
+              href="https://discord.gg/6Z7ubRYJbv"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Join Discord
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <div>
+              <strong id="serverStatus">Awaiting Connection</strong>
+              <span>Server Status</span>
+            </div>
+
+            <div class="meta-divider"></div>
+
+            <div>
+              <strong>FiveM</strong>
+              <span>Platform</span>
+            </div>
+
+            <div class="meta-divider"></div>
+
+            <div>
+              <strong>Community First</strong>
+              <span>Experience</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-indicator" href="#about" aria-label="Scroll to about">
+        <span>Explore</span>
+        <div class="scroll-line"></div>
+      </a>
+    </section>
+
+    <section class="section section-about" id="about">
+      <div class="section-container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">01 / The Story</span>
+
+          <h2>
+            Every character deserves
+            <span>another chapter.</span>
+          </h2>
+
+          <p>
+            The Next Episode RP is built around one idea: the best roleplay
+            happens when players are given room to create stories that actually
+            matter.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="story-card story-red reveal">
+            <span class="story-number">01</span>
+            <div class="story-icon">◆</div>
+            <h3>Create Your Character</h3>
+            <p>
+              Start from nothing and build an identity shaped by the decisions
+              you make inside the city.
+            </p>
+          </article>
+
+          <article class="story-card story-purple reveal">
+            <span class="story-number">02</span>
+            <div class="story-icon">◆</div>
+            <h3>Build Your Story</h3>
+            <p>
+              Make allies, create rivals, pursue careers, build businesses,
+              and leave your mark on the community.
+            </p>
+          </article>
+
+          <article class="story-card story-green reveal">
+            <span class="story-number">03</span>
+            <div class="story-icon">◆</div>
+            <h3>Shape What Comes Next</h3>
+            <p>
+              Every interaction can become the beginning of something bigger.
+              Your next episode is yours to write.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-features" id="features">
+      <div class="section-container">
+        <div class="section-heading centered reveal">
+          <span class="section-kicker">02 / The Experience</span>
+          <h2>More than a server.</h2>
+          <p>
+            A roleplay environment designed around player-created stories,
+            progression, and community.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon red">01</div>
+            <h3>Story-Driven RP</h3>
+            <p>
+              Characters and their choices are at the center of the experience.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon purple">02</div>
+            <h3>Community Focused</h3>
+            <p>
+              A city becomes memorable because of the people creating it together.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon green">03</div>
+            <h3>Player Progression</h3>
+            <p>
+              Build reputation, relationships, careers, and long-term character arcs.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon white">04</div>
+            <h3>Serious Roleplay</h3>
+            <p>
+              Meaningful interactions and immersive storytelling come first.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon red">05</div>
+            <h3>Dynamic City</h3>
+            <p>
+              Your choices can create opportunities, consequences, and new stories.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon purple">06</div>
+            <h3>Growing World</h3>
+            <p>
+              New chapters, systems, events, and experiences can expand over time.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="community-section" id="community">
+      <div class="community-background"></div>
+
+      <div class="section-container">
+        <div class="community-card reveal">
+          <div class="community-copy">
+            <span class="section-kicker">03 / Community</span>
+
+            <h2>
+              The story starts
+              <span>before you load in.</span>
+            </h2>
+
+            <p>
+              Join The Next Episode RP Discord to meet the community, follow
+              announcements, learn about the city, and prepare your character.
+            </p>
+
+            <div class="community-actions">
+              <a
+                class="button button-discord"
+                href="https://discord.gg/6Z7ubRYJbv"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Join Our Discord
+                <span>↗</span>
+              </a>
+
+              <button
+                class="text-button"
+                id="copyDiscordButton"
+                type="button"
+              >
+                Copy Invite
+              </button>
+            </div>
+          </div>
+
+          <div class="community-emblem">
+            <img
+              src="assets/tne-logo.png"
+              alt=""
+              aria-hidden="true"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section rules-section" id="rules">
+      <div class="section-container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">04 / Standards</span>
+          <h2>Respect the story.</h2>
+          <p>
+            Good roleplay works when everyone protects the experience of the
+            people around them.
+          </p>
+        </div>
+
+        <div class="rules-grid">
+          <article class="rule reveal">
+            <span>01</span>
+            <div>
+              <h3>Respect Other Players</h3>
+              <p>
+                Treat other members of the community fairly both in and out of character.
+              </p>
+            </div>
+          </article>
+
+          <article class="rule reveal">
+            <span>02</span>
+            <div>
+              <h3>Value Roleplay</h3>
+              <p>
+                Prioritize believable interactions and meaningful scenes over winning.
+              </p>
+            </div>
+          </article>
+
+          <article class="rule reveal">
+            <span>03</span>
+            <div>
+              <h3>Keep IC & OOC Separate</h3>
+              <p>
+                Character conflict should remain character conflict.
+              </p>
+            </div>
+          </article>
+
+          <article class="rule reveal">
+            <span>04</span>
+            <div>
+              <h3>Follow Staff Direction</h3>
+              <p>
+                Staff decisions should be respected while concerns are handled through proper channels.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <p class="rules-note reveal">
+          Full official server rules should be published here once provided by management.
+        </p>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="faq">
+      <div class="section-container narrow">
+        <div class="section-heading centered reveal">
+          <span class="section-kicker">05 / FAQ</span>
+          <h2>Before your next episode.</h2>
+        </div>
+
+        <div class="faq-list">
+          <article class="faq-item reveal">
+            <button class="faq-question" type="button">
+              <span>What is The Next Episode RP?</span>
+              <span class="faq-plus">+</span>
+            </button>
+
+            <div class="faq-answer">
+              <p>
+                The Next Episode RP is a FiveM roleplay community focused on
+                creating immersive character-driven stories.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item reveal">
+            <button class="faq-question" type="button">
+              <span>How do I join?</span>
+              <span class="faq-plus">+</span>
+            </button>
+
+            <div class="faq-answer">
+              <p>
+                Join the Discord first for the latest information. Direct FiveM
+                connection details will appear here once the server's permanent
+                join information is available.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item reveal">
+            <button class="faq-question" type="button">
+              <span>Where can I read announcements?</span>
+              <span class="faq-plus">+</span>
+            </button>
+
+            <div class="faq-answer">
+              <p>
+                Official announcements and community updates can be found in
+                The Next Episode RP Discord.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item reveal">
+            <button class="faq-question" type="button">
+              <span>Is the server currently accepting new players?</span>
+              <span class="faq-plus">+</span>
+            </button>
+
+            <div class="faq-answer">
+              <p>
+                Check the Discord for the latest server availability,
+                onboarding information, and application requirements.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <div class="final-cta-glow"></div>
+
+      <div class="section-container">
+        <div class="final-cta-content reveal">
+          <span class="section-kicker">YOUR STORY IS WAITING</span>
+
+          <h2>
+            What happens in
+            <span>your next episode?</span>
+          </h2>
+
+          <p>
+            Create the character. Enter the city. Start the story.
+          </p>
+
+          <div class="hero-actions centered-actions">
+            <button
+              class="button button-primary"
+              id="playButtonBottom"
+              type="button"
+            >
+              Play Now
+              <span>→</span>
+            </button>
+
+            <a
+              class="button button-secondary"
+              href="https://discord.gg/6Z7ubRYJbv"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Join Discord
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <img
+          src="assets/tne-logo.png"
+          alt="The Next Episode RP"
+        >
+
+        <div>
+          <strong>The Next Episode RP</strong>
+          <span>FiveM Roleplay Community</span>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#rules">Rules</a>
+
+        <a
+          href="https://discord.gg/6Z7ubRYJbv"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Discord
+        </a>
+      </div>
+
+      <p class="footer-copy">
+        © <span id="currentYear"></span> The Next Episode RP.
+        All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <div
+    class="toast"
+    id="toast"
+    role="status"
+    aria-live="polite"
+  ></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
